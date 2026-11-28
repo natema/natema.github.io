@@ -5,9 +5,17 @@
 <img src="images/ema.png" alt="Emanuele Natale" style="border-radius:100%; float: right; width:320px;  background-color: #0e6b0e; ">
 ~~~
 
-CNRS research scientist and [3IA Côte d'Azur][3IA] Chair (INRIA / Université Côte d'Azur).
-
 [GitHub](https://github.com/natema) · [graph-theory-AI](https://github.com/graph-theory-AI) · [Google Scholar](https://scholar.google.com/citations?user=m2P3BH4AAAAJ) · [LinkedIn](https://www.linkedin.com/in/enatale) · [X](https://x.com/emanatale) · [CV](/cv/) · [Contact](/contact/)
+
+~~~
+<div itemscope itemtype="https://schema.org/Person"   style="display: flex; align-items: center;"   ><a itemprop="sameAs" content="https://orcid.org/0000-0002-8755-3892" href="https://orcid.org/0000-0002-8755-3892" target="orcid.widget" rel="me noopener noreferrer" ><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1.5em; float: left;" alt="ORCID iD icon">https://orcid.org/0000-0002-8755-3892</a></div>
+<br>
+~~~
+
+### About me
+
+I am a tenured research scientist (HDR) at [CNRS] (the French national research agency), based at [Université Côte d'Azur][UCA], where I hold a Chair at the [3IA Côte d'Azur][3IA] AI institute and I am associated to the [COATI Project-Team][COATI] between [INRIA] and [I3S][I3S].
+Currently, I am a long-term visitor in Prof. Petra Mutzel's group at [University of Bonn](https://www.informatik.uni-bonn.de/en/) and a member of the [Lamarr Institute](https://lamarr-institute.org/).
 
 ### My research
 
@@ -19,16 +27,6 @@ More broadly, I study fundamental mathematical and algorithmic aspects of intell
 My work spans machine learning, computational neuroscience, and distributed systems.
 
 I give a quick overview of my contributions [here](/research/#research_bio). See also my [AI projects & software](/software/).
-
-### About me
-
-I am a tenured research scientist (HDR) at [CNRS] (the French national research agency), based at [Université Côte d'Azur][UCA], where I hold a Chair at the [3IA Côte d'Azur][3IA] AI institute. I am a member of the [COATI Project-Team][COATI] between [INRIA] and [I3S][I3S], and the coordinator of the [ELECTRON Associated INRIA Team](https://team.inria.fr/electron/) with King's College London.
-Currently, I am a long-term visitor in Prof. Petra Mutzel's group at [University of Bonn](https://www.informatik.uni-bonn.de/en/) and a member of the [Lamarr Institute](https://lamarr-institute.org/).
-
-~~~
-<div itemscope itemtype="https://schema.org/Person"   style="display: flex; align-items: center;"   ><a itemprop="sameAs" content="https://orcid.org/0000-0002-8755-3892" href="https://orcid.org/0000-0002-8755-3892" target="orcid.widget" rel="me noopener noreferrer" ><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1.5em; float: left;" alt="ORCID iD icon">https://orcid.org/0000-0002-8755-3892</a></div>
-<br>
-~~~
 
 ### Short Bio
 
