@@ -31,7 +31,7 @@ tags = ["syntax", "code"]
 * [Aakash Kumar](https://aakash-verse.github.io/) (UCA), 2025 — 2028 (expected).
 * [Pierre Pereira](https://pierrot-lc.dev/) (UCA), 2024 — 2027 (expected).
 * [Niccolò D'Archivio](https://sites.google.com/view/niccolo-darchivio/home) (UCA), 2024 — 2027 (expected).
-* [Davide Ferre](https://dferre97.github.io/) (UCA), 2024 — 2026 (expected).
+* [Davide Ferre](https://dferre97.github.io/) (UCA), 2024 — 2026.
 * [Arthur Carvalho Walraven Da Cunha](https://arthurwalraven.github.io/) (UCA), 2020 — 2023.
 * [Francesco D'Amore](https://fdamore95.github.io/) (UCA), 2019 — 2022.
 * [Emilio Cruciani](https://sites.google.com/view/emiliocruciani/) (Gran Sasso Science Institute), 2016 — 2019.
