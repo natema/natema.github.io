@@ -1,0 +1,17 @@
+# HAL records deliberately NOT listed in publications.md.
+# One per line: <halId>  <reason>. Lines starting with # are ignored.
+# scripts/hal_publications.py check skips these ids.
+
+# Posters (the corresponding papers are listed)
+hal-05618360  poster of the AAMAS 2026 extended abstract (Noisy PULL)
+hal-05079155  poster of the AAMAS 2025 extended abstract (federated learning)
+hal-04931809  poster of the NeurIPS 2024 paper (sparsity of the SLTH)
+hal-04130380  poster, NeuroMod meeting 2023 (Temporal Brain Networks dataset)
+hal-03596672  poster of the AAAI 2022 paper (planning with biological neurons)
+hal-03685173  poster, NeuroMod meeting 2022 (hyperbolic model, brain dynamics)
+hal-03694177  poster, HALG 2022 (parallel Levy walks; paper is PODC 2021)
+hal-03483921  poster, MOMI 2021 (opinion dynamics)
+
+# Superseded or not a separate publication
+hal-04778388  2024 preprint of "Fast and Robust Information Spreading in the Noisy PULL Model", published at DISC 2026 (hal-05758698)
+hal-01848636  supplementary information of the PLoS Comp. Biol. 2018 paper (hal-01953778)
