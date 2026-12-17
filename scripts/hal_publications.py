@@ -19,7 +19,6 @@ Usage (from the repository root):
 
 Requires Python 3.8+, standard library only. HAL search API docs: https://api.archives-ouvertes.fr/docs/search
 """
-import datetime
 import json
 import re
 import sys
@@ -40,13 +39,10 @@ FIELDS = [
 HAL_ID_RE = re.compile(r"\b((?:hal|tel)-\d{8})\b")
 
 # Page sections, in display order: (heading, HAL document types).
-# On the page, preprints are split into "Recent preprints" (current year, at the
-# top) and "Other preprints" (after the conference papers); `generate` puts them
-# all in one section.
 SECTIONS = [
-    ("Recent preprints / Other preprints", {"UNDEFINED"}),
-    ("Journal articles", {"ART"}),
     ("Conference papers", {"COMM"}),
+    ("Journal articles", {"ART"}),
+    ("Preprints", {"UNDEFINED"}),
     ("Edited proceedings", {"PROCEEDINGS"}),
     ("Theses", {"THESE", "HDR"}),
     ("Reports, data and other", {"REPORT", "OTHER"}),
@@ -113,32 +109,8 @@ def generate(docs):
     print("\n".join(out))
 
 
-def check_recent_preprints(text):
-    """The "Recent preprints" section holds only current-year preprints, and is
-    omitted when there are none. Returns a list of problems."""
-    year = datetime.date.today().year
-    m = re.search(r"(?ms)^## Recent preprints\n(.*?)(?=^## |\Z)", text)
-    if not m:
-        return []
-    entries = [l for l in m.group(1).splitlines() if l.startswith("* ")]
-    problems = []
-    if not entries:
-        problems.append('"Recent preprints" is empty: remove the section.')
-    for l in entries:
-        y = re.search(r"\*\*\. .*?(\d{4})\. \[HAL\]", l)
-        if y and int(y.group(1)) < year:
-            problems.append(f'Older than {year}, move to "Other preprints": {l[:100]}...')
-    return problems
-
-
 def check(docs):
     text = PAGE.read_text()
-    recent_problems = check_recent_preprints(text)
-    if recent_problems:
-        print('"Recent preprints" section needs updating:')
-        for msg in recent_problems:
-            print("  " + msg)
-        print()
     on_page = set(HAL_ID_RE.findall(text))
     known = on_page | excluded_ids()
     hal_ids = {d["halId_s"] for d in docs}
@@ -152,7 +124,7 @@ def check(docs):
             print(f"  {i}  https://hal.science/{i}")
     if not missing:
         print("\nThe page is up to date with HAL.")
-        return 1 if recent_problems else 0
+        return 0
     print(f"\n{len(missing)} HAL record(s) not on the page. Add each to its section of "
           f"publications.md, or list it in {EXCLUDED.relative_to(ROOT)} with a reason:\n")
     for d in missing:
