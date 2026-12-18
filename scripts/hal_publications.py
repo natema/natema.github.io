@@ -125,7 +125,7 @@ def check(docs):
     if not missing:
         print("\nThe page is up to date with HAL.")
         return 0
-    print(f"\n{len(missing)} HAL record(s) not on the page. Add each to its section of "
+    print(f"\n{len(missing)} HAL record(s) not on the page. Add each under its year and type in "
           f"publications.md, or list it in {EXCLUDED.relative_to(ROOT)} with a reason:\n")
     for d in missing:
         print(f"[{section_of(d)}]  ({d['docType_s']})")

@@ -23,11 +23,14 @@ publishes it to the `gh-pages` branch.
 
    Conventions of `publications.md` (the script prints HAL's raw metadata,
    so adapt each new entry to them):
-   - Sections, in order: Conference papers, Journal articles, Preprints,
-     Edited proceedings, Theses, Reports, data and other. Newest first within
-     each section.
-   - When a preprint is accepted, move its entry from Preprints to its venue's
-     section (the check script does not notice type changes on HAL).
+   - The page is organized by year (`## 2026`, newest first, with the year
+     index line at the top listing every year), and within each year by type
+     (`###` subsections, in this order, only those that have entries):
+     Conference papers, Journal articles, Preprints, Edited proceedings,
+     Theses, Reports, data and other. The year of a conference paper is the
+     venue's year; otherwise the publication year.
+   - When a preprint is accepted, move its entry to the venue's year and type
+     (the check script does not notice type changes on HAL).
    - Conference venues are written `*ACRONYM YEAR (Full name)*`, e.g.
      `*PODC 2026 (ACM Symposium on Principles of Distributed Computing)*`,
      with no separate trailing year.
